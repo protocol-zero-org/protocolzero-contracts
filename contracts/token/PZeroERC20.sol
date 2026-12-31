@@ -12,7 +12,7 @@ abstract contract PZeroERC20  is ERC20 {
      construct(address _pZeroAddress) {
 
         require(_pZero != address(0), "ProtocolZero: zero address");
-        pqZero = IProtocolZero(_pqZero);
+        pqZero = IProtocolZero(_pqZeroAddress);
 
      }
     function _update(address from, address to, uint256 value) internal virtual override {
