@@ -1,5 +1,5 @@
 {
-  "name": "@protocolzero/contracts",
+  "name": "@protocolzeroorg/contracts",
   "version": "1.0.0",
   "description": "Post-Quantum ERC-20 security hooks and interfaces for ProtocolZero on X Layer",
   "license": "MIT",
