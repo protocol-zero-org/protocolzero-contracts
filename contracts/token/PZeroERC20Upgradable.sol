@@ -9,19 +9,18 @@ import {IProtocolZero} from "../interfaces/IProtocolZero.sol";
 abstract contract PZeroERC20Upgradeable is Initializable, ERC20Upgradeable {
 
 
-    IProtocolZero public pqZero; 
+    IProtocolZero public pZero; 
 
-    function __PZeroERC20Upgradable_init(address _pqZero) internal onlyInitializing {
-        require(_pqZero != address(0), "ProtocolZero: address error");
-        pqZero = IProtocolZero(_pqZero);
+    function __PZeroERC20Upgradable_init(address _pZero) internal onlyInitializing {
+        require(_pZero != address(0), "ProtocolZero: address error");
+        pZero = IProtocolZero(_pZero);
     }
 
     function _update(address from, address to, uint256 value) internal virtual override {
         if (from != address(0)) {
-            pqZero.validatePQTransfer(from, to, value);
+            pZero.validatePQTransfer(from, to, value);
         }
         super._update(from, to, value);
     }
 }
-
 
