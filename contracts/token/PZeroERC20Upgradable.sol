@@ -11,7 +11,7 @@ abstract contract PZeroERC20Upgradeable is Initializable, ERC20Upgradeable {
 
     IProtocolZero public pqZero; 
 
-    function __ERC20PQProtected_init(address _pqZero) internal onlyInitializing {
+    function __PZeroERC20Upgradable_init(address _pqZero) internal onlyInitializing {
         require(_pqZero != address(0), "ProtocolZero: address error");
         pqZero = IProtocolZero(_pqZero);
     }
